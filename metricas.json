@@ -5,22 +5,22 @@
     "categoria": "Animals & Pets",
     "seguidores": 46,
     "seguidos": 3,
-    "personas_hablando": 28,
-    "foto_perfil": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/825286629_28604489712564817_7866327839881392565_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=lbUvmyMQDxgQ7kNvwFmSrYV&_nc_oc=AdpP0RwrV0eClUp5kxdaw_SkJj1M5CKkqAFo1AfC0TfxNFtuR_JiBrsEmRhMApt-GBg&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&edm=AJdBtusEAAAA&_nc_gid=pLMV8RwOMJN2gjUoPjuqQw&_nc_tpa=Q5bMBQJsrrUM3jZuSglhb30S7IEmHKGmTfSJbMR8A70_QVGoALhc2XSaOj4GFlRyQar7yJhFYujHFcDt3g&oh=00_AQUO7EXOy9y7ji5VksbLDvFjPnO3qK3nxKavRCutFcPnhQ&oe=6B102CAB",
-    "ultima_actualizacion": "2026-11-28T04:52:51.054Z"
+    "personas_hablando": 27,
+    "foto_perfil": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/825286629_28604489712564817_7866327839881392565_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=lbUvmyMQDxgQ7kNvwGo7kNw&_nc_oc=AdoyHE1wkNFDLUWjnJj8opcbluhUhEzJgsyi7VvSOVmSAGeFh5LR37GG8XNPsvSngLI&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&edm=AJdBtusEAAAA&_nc_gid=lzpUfwNibeUiIy16x6E8MQ&_nc_tpa=Q5bMBQLsrxUCg6CvN1zcPZubG7w7ydAieCalOSobecUGO7Z3STdK9KzedNDg1lZyQsQZyE-bxY3sHqrXsg&oh=00_AQXJi7FG8SCfV5Ql1Yxef_2KhdH-7p1si8MjEORzH9Z5tw&oe=6B110DAB",
+    "ultima_actualizacion": "2026-11-28T20:27:31.893Z"
   },
   "resumen_kpis": {
     "total_seguidores": 46,
     "seguidores_detalle": "46 seguidores • 3 seguidos",
     "crecimiento_semanal": "+35%",
     "seguidores_nuevos_semana": 7,
-    "personas_hablando": 28,
+    "personas_hablando": 27,
     "alcance_estimado": 828,
     "interacciones_totales": 0,
     "reacciones_totales": 0,
     "comentarios_totales": 0,
     "compartidos_totales": 0,
-    "programados_en_servidores_meta": 12,
+    "programados_en_servidores_meta": 9,
     "total_publicaciones_sistema": 120
   },
   "rendimiento_por_horario": [
@@ -68,6 +68,39 @@
     }
   ],
   "ultimos_posts_publicados": [
+    {
+      "id": "1367888553074849_122113543977507613",
+      "url": "https://www.facebook.com/1367888553074849_122113543977507613",
+      "mensaje": "«Tienes poder sobre tu mente, no sobre los acontecimientos. Date cuenta de esto y encontrarás la fuerza». — Marco Aurelio 🏛️⚔️\n\nHoy te vas ",
+      "fecha": "2026-11-28T17:30:02+0000",
+      "reacciones": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "tipo": "post",
+      "estado": "publicado"
+    },
+    {
+      "id": "1367888553074849_122113452123507613",
+      "url": "https://www.facebook.com/1367888553074849_122113452123507613",
+      "mensaje": "Don Marcos llamó al nuevo dueño del taller mecánico que acababa de quebrar. Una voz apresurada le contestó que se estaban llevando la maquin",
+      "fecha": "2026-11-28T12:30:02+0000",
+      "reacciones": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "tipo": "post",
+      "estado": "publicado"
+    },
+    {
+      "id": "1367888553074849_122113452033507613",
+      "url": "https://www.facebook.com/1367888553074849_122113452033507613",
+      "mensaje": "«No tenemos poco tiempo, sino que perdemos mucho». — Séneca (Sobre la brevedad de la vida) ⏳🏛️\n\nNos quejamos constantemente de que la vida ",
+      "fecha": "2026-11-28T08:00:03+0000",
+      "reacciones": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "tipo": "post",
+      "estado": "publicado"
+    },
     {
       "id": "1367888553074849_122113131117507613",
       "url": "https://www.facebook.com/1367888553074849_122113131117507613",
@@ -309,39 +342,6 @@
       "compartidos": 0,
       "tipo": "post",
       "estado": "publicado"
-    },
-    {
-      "id": "1367888553074849_122110729803507613",
-      "url": "https://www.facebook.com/1367888553074849_122110729803507613",
-      "mensaje": "La señora Carmela vio salir el camión de mudanza a toda velocidad. Diez minutos después, una cachorrita peluda y blanca salió corriendo del ",
-      "fecha": "2026-11-22T12:30:05+0000",
-      "reacciones": 0,
-      "comentarios": 0,
-      "compartidos": 0,
-      "tipo": "post",
-      "estado": "publicado"
-    },
-    {
-      "id": "1367888553074849_122110729707507613",
-      "url": "https://www.facebook.com/1367888553074849_122110729707507613",
-      "mensaje": "«No nos afecta lo que nos sucede, sino el juicio que nos formamos de lo que nos sucede». — Epicteto 🏛️🛡️\n\nEpicteto nació esclavo, soportó ",
-      "fecha": "2026-11-22T08:00:03+0000",
-      "reacciones": 0,
-      "comentarios": 0,
-      "compartidos": 0,
-      "tipo": "post",
-      "estado": "publicado"
-    },
-    {
-      "id": "1367888553074849_122110364385507613",
-      "url": "https://www.facebook.com/1367888553074849_122110364385507613",
-      "mensaje": "Don Aurelio vio cómo cerraron la maderería para siempre y pusieron cinta amarilla de clausura. Al guardia de seguridad le liquidaron su suel",
-      "fecha": "2026-11-21T20:30:01+0000",
-      "reacciones": 0,
-      "comentarios": 0,
-      "compartidos": 0,
-      "tipo": "post",
-      "estado": "publicado"
     }
   ],
   "proximos_programados_meta": [
@@ -407,27 +407,6 @@
       "mensaje": "Doña Beatriz subió a tender ropa y escuchó un llanto seco en la azotea de enfrente. La casa llevaba dos semanas deshabitada con el letrero d",
       "fecha_programada": "2026-11-28T20:30:00.000Z",
       "estado": "programado_en_meta"
-    },
-    {
-      "id": "1367888553074849_122113543977507613",
-      "url": "https://www.facebook.com/1367888553074849_122113543977507613",
-      "mensaje": "«Tienes poder sobre tu mente, no sobre los acontecimientos. Date cuenta de esto y encontrarás la fuerza». — Marco Aurelio 🏛️⚔️\n\nHoy te vas ",
-      "fecha_programada": "2026-11-28T17:30:00.000Z",
-      "estado": "programado_en_meta"
-    },
-    {
-      "id": "1367888553074849_122113452123507613",
-      "url": "https://www.facebook.com/1367888553074849_122113452123507613",
-      "mensaje": "Don Marcos llamó al nuevo dueño del taller mecánico que acababa de quebrar. Una voz apresurada le contestó que se estaban llevando la maquin",
-      "fecha_programada": "2026-11-28T12:30:00.000Z",
-      "estado": "programado_en_meta"
-    },
-    {
-      "id": "1367888553074849_122113452033507613",
-      "url": "https://www.facebook.com/1367888553074849_122113452033507613",
-      "mensaje": "«No tenemos poco tiempo, sino que perdemos mucho». — Séneca (Sobre la brevedad de la vida) ⏳🏛️\n\nNos quejamos constantemente de que la vida ",
-      "fecha_programada": "2026-11-28T08:00:00.000Z",
-      "estado": "programado_en_meta"
     }
   ],
   "instagram": {
@@ -436,7 +415,7 @@
     "name": "Huellas con propósito",
     "followers": 1,
     "media_count": 15,
-    "picture": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/846964896_18127515184894503_9206256640984781246_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=qnRcPAWq1jcQ7kNvwFDLMNC&_nc_oc=AdqGPAliGfyUab6gsyOBqvoCtivK2RHPsy1Oh8fMHvs-D58YHkABFRpn-tcGyGoPfCI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=JtVZ9s_llIEnaLLDzqfy6w&oh=00_AQWNmPDWipDbppc85G3BvgSX520yaG9jznB7iDBidswF7g&oe=6B1037AE"
+    "picture": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/846964896_18127515184894503_9206256640984781246_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=qnRcPAWq1jcQ7kNvwGf_Mjv&_nc_oc=Adp-4O4WYP6xlfxVFf03ijD7jWmbPtTYFTKFNfW96AP6r6e4GjzNuGaw_Apusx3WGLk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=VQXtTFCCNv5C_bj1hHCnlg&oh=00_AQWfoG0PBzZcVlrzf7aBRAcQbVSIjR59GgsI2YXhB_97Lw&oe=6B1118AE"
   },
   "paginas": {
     "1367888553074849": {
@@ -446,22 +425,22 @@
         "categoria": "Animals & Pets",
         "seguidores": 46,
         "seguidos": 3,
-        "personas_hablando": 28,
-        "foto_perfil": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/825286629_28604489712564817_7866327839881392565_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=lbUvmyMQDxgQ7kNvwFmSrYV&_nc_oc=AdpP0RwrV0eClUp5kxdaw_SkJj1M5CKkqAFo1AfC0TfxNFtuR_JiBrsEmRhMApt-GBg&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&edm=AJdBtusEAAAA&_nc_gid=pLMV8RwOMJN2gjUoPjuqQw&_nc_tpa=Q5bMBQJsrrUM3jZuSglhb30S7IEmHKGmTfSJbMR8A70_QVGoALhc2XSaOj4GFlRyQar7yJhFYujHFcDt3g&oh=00_AQUO7EXOy9y7ji5VksbLDvFjPnO3qK3nxKavRCutFcPnhQ&oe=6B102CAB",
-        "ultima_actualizacion": "2026-11-28T04:52:51.054Z"
+        "personas_hablando": 27,
+        "foto_perfil": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/825286629_28604489712564817_7866327839881392565_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=lbUvmyMQDxgQ7kNvwGo7kNw&_nc_oc=AdoyHE1wkNFDLUWjnJj8opcbluhUhEzJgsyi7VvSOVmSAGeFh5LR37GG8XNPsvSngLI&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&edm=AJdBtusEAAAA&_nc_gid=lzpUfwNibeUiIy16x6E8MQ&_nc_tpa=Q5bMBQLsrxUCg6CvN1zcPZubG7w7ydAieCalOSobecUGO7Z3STdK9KzedNDg1lZyQsQZyE-bxY3sHqrXsg&oh=00_AQXJi7FG8SCfV5Ql1Yxef_2KhdH-7p1si8MjEORzH9Z5tw&oe=6B110DAB",
+        "ultima_actualizacion": "2026-11-28T20:27:31.893Z"
       },
       "resumen_kpis": {
         "total_seguidores": 46,
         "seguidores_detalle": "46 seguidores • 3 seguidos",
         "crecimiento_semanal": "+35%",
         "seguidores_nuevos_semana": 7,
-        "personas_hablando": 28,
+        "personas_hablando": 27,
         "alcance_estimado": 828,
         "interacciones_totales": 0,
         "reacciones_totales": 0,
         "comentarios_totales": 0,
         "compartidos_totales": 0,
-        "programados_en_servidores_meta": 12,
+        "programados_en_servidores_meta": 9,
         "total_publicaciones_sistema": 120
       },
       "rendimiento_por_horario": [
@@ -509,6 +488,39 @@
         }
       ],
       "ultimos_posts_publicados": [
+        {
+          "id": "1367888553074849_122113543977507613",
+          "url": "https://www.facebook.com/1367888553074849_122113543977507613",
+          "mensaje": "«Tienes poder sobre tu mente, no sobre los acontecimientos. Date cuenta de esto y encontrarás la fuerza». — Marco Aurelio 🏛️⚔️\n\nHoy te vas ",
+          "fecha": "2026-11-28T17:30:02+0000",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
+        },
+        {
+          "id": "1367888553074849_122113452123507613",
+          "url": "https://www.facebook.com/1367888553074849_122113452123507613",
+          "mensaje": "Don Marcos llamó al nuevo dueño del taller mecánico que acababa de quebrar. Una voz apresurada le contestó que se estaban llevando la maquin",
+          "fecha": "2026-11-28T12:30:02+0000",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
+        },
+        {
+          "id": "1367888553074849_122113452033507613",
+          "url": "https://www.facebook.com/1367888553074849_122113452033507613",
+          "mensaje": "«No tenemos poco tiempo, sino que perdemos mucho». — Séneca (Sobre la brevedad de la vida) ⏳🏛️\n\nNos quejamos constantemente de que la vida ",
+          "fecha": "2026-11-28T08:00:03+0000",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
+        },
         {
           "id": "1367888553074849_122113131117507613",
           "url": "https://www.facebook.com/1367888553074849_122113131117507613",
@@ -750,39 +762,6 @@
           "compartidos": 0,
           "tipo": "post",
           "estado": "publicado"
-        },
-        {
-          "id": "1367888553074849_122110729803507613",
-          "url": "https://www.facebook.com/1367888553074849_122110729803507613",
-          "mensaje": "La señora Carmela vio salir el camión de mudanza a toda velocidad. Diez minutos después, una cachorrita peluda y blanca salió corriendo del ",
-          "fecha": "2026-11-22T12:30:05+0000",
-          "reacciones": 0,
-          "comentarios": 0,
-          "compartidos": 0,
-          "tipo": "post",
-          "estado": "publicado"
-        },
-        {
-          "id": "1367888553074849_122110729707507613",
-          "url": "https://www.facebook.com/1367888553074849_122110729707507613",
-          "mensaje": "«No nos afecta lo que nos sucede, sino el juicio que nos formamos de lo que nos sucede». — Epicteto 🏛️🛡️\n\nEpicteto nació esclavo, soportó ",
-          "fecha": "2026-11-22T08:00:03+0000",
-          "reacciones": 0,
-          "comentarios": 0,
-          "compartidos": 0,
-          "tipo": "post",
-          "estado": "publicado"
-        },
-        {
-          "id": "1367888553074849_122110364385507613",
-          "url": "https://www.facebook.com/1367888553074849_122110364385507613",
-          "mensaje": "Don Aurelio vio cómo cerraron la maderería para siempre y pusieron cinta amarilla de clausura. Al guardia de seguridad le liquidaron su suel",
-          "fecha": "2026-11-21T20:30:01+0000",
-          "reacciones": 0,
-          "comentarios": 0,
-          "compartidos": 0,
-          "tipo": "post",
-          "estado": "publicado"
         }
       ],
       "proximos_programados_meta": [
@@ -848,27 +827,6 @@
           "mensaje": "Doña Beatriz subió a tender ropa y escuchó un llanto seco en la azotea de enfrente. La casa llevaba dos semanas deshabitada con el letrero d",
           "fecha_programada": "2026-11-28T20:30:00.000Z",
           "estado": "programado_en_meta"
-        },
-        {
-          "id": "1367888553074849_122113543977507613",
-          "url": "https://www.facebook.com/1367888553074849_122113543977507613",
-          "mensaje": "«Tienes poder sobre tu mente, no sobre los acontecimientos. Date cuenta de esto y encontrarás la fuerza». — Marco Aurelio 🏛️⚔️\n\nHoy te vas ",
-          "fecha_programada": "2026-11-28T17:30:00.000Z",
-          "estado": "programado_en_meta"
-        },
-        {
-          "id": "1367888553074849_122113452123507613",
-          "url": "https://www.facebook.com/1367888553074849_122113452123507613",
-          "mensaje": "Don Marcos llamó al nuevo dueño del taller mecánico que acababa de quebrar. Una voz apresurada le contestó que se estaban llevando la maquin",
-          "fecha_programada": "2026-11-28T12:30:00.000Z",
-          "estado": "programado_en_meta"
-        },
-        {
-          "id": "1367888553074849_122113452033507613",
-          "url": "https://www.facebook.com/1367888553074849_122113452033507613",
-          "mensaje": "«No tenemos poco tiempo, sino que perdemos mucho». — Séneca (Sobre la brevedad de la vida) ⏳🏛️\n\nNos quejamos constantemente de que la vida ",
-          "fecha_programada": "2026-11-28T08:00:00.000Z",
-          "estado": "programado_en_meta"
         }
       ],
       "instagram": {
@@ -877,7 +835,7 @@
         "name": "Huellas con propósito",
         "followers": 1,
         "media_count": 15,
-        "picture": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/846964896_18127515184894503_9206256640984781246_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=qnRcPAWq1jcQ7kNvwFDLMNC&_nc_oc=AdqGPAliGfyUab6gsyOBqvoCtivK2RHPsy1Oh8fMHvs-D58YHkABFRpn-tcGyGoPfCI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=JtVZ9s_llIEnaLLDzqfy6w&oh=00_AQWNmPDWipDbppc85G3BvgSX520yaG9jznB7iDBidswF7g&oe=6B1037AE"
+        "picture": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/846964896_18127515184894503_9206256640984781246_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=qnRcPAWq1jcQ7kNvwGf_Mjv&_nc_oc=Adp-4O4WYP6xlfxVFf03ijD7jWmbPtTYFTKFNfW96AP6r6e4GjzNuGaw_Apusx3WGLk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=VQXtTFCCNv5C_bj1hHCnlg&oh=00_AQWfoG0PBzZcVlrzf7aBRAcQbVSIjR59GgsI2YXhB_97Lw&oe=6B1118AE"
       }
     },
     "1375923958937880": {
@@ -885,23 +843,23 @@
         "id": "1375923958937880",
         "nombre": "Metalidad de Acero",
         "categoria": "Digital creator",
-        "seguidores": 1706,
+        "seguidores": 1719,
         "seguidos": 0,
-        "personas_hablando": 537,
-        "foto_perfil": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/840874239_28641464222200699_8608299845012300889_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=vRW61xubvv8Q7kNvwGffAmo&_nc_oc=Adot0xX1DyRUEP1uyYP7K38LiPxVGeXteMhmR7llhcuNu8jdXf4-S5_GAjuKFwvrFus&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AJdBtusEAAAA&_nc_gid=ek1xY9jPzDzPl7JUpXs_3Q&_nc_tpa=Q5bMBQLk0lpXboUlAkvdlCBWTBKgVEubbh6PI2gy0-riuCGmBLEzvf6v8YGcHE7lMBkkJWSfoOEFSwSu-w&oh=00_AQWylGsG7_1o_jxv0WIXGibkjbKsg269fGyUlRrXJYI8DQ&oe=6B102D8B",
-        "ultima_actualizacion": "2026-11-28T04:52:52.300Z"
+        "personas_hablando": 558,
+        "foto_perfil": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/840874239_28641464222200699_8608299845012300889_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=vRW61xubvv8Q7kNvwFgb18k&_nc_oc=AdpkxBVPE_yO_NnUv4uAOucXJdO4s9oeZpnU0OIs6tSaFRg-K7_1ycQT-T4V0ygA2Uk&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&edm=AJdBtusEAAAA&_nc_gid=Egdy2hiNKJd5jrD4Igy_7Q&_nc_tpa=Q5bMBQKTf-uVFPXU-XU3ZXZKkjjHsaUiUaH7TSXrQwRxptdXc2JJiXGzibG75jjHz78VKa0uJeSVZmrjrA&oh=00_AQUY2WRiZDat8IvA9lLbKgeh8BWY3gR3o9YnOjNPK0un6g&oe=6B110E8B",
+        "ultima_actualizacion": "2026-11-28T20:27:34.830Z"
       },
       "resumen_kpis": {
-        "total_seguidores": 1706,
-        "seguidores_detalle": "1706 seguidores • 0 seguidos",
+        "total_seguidores": 1719,
+        "seguidores_detalle": "1719 seguidores • 0 seguidos",
         "crecimiento_semanal": "+100%",
-        "seguidores_nuevos_semana": 1706,
-        "personas_hablando": 537,
-        "alcance_estimado": 30708,
-        "interacciones_totales": 16,
-        "reacciones_totales": 9,
+        "seguidores_nuevos_semana": 1719,
+        "personas_hablando": 558,
+        "alcance_estimado": 30942,
+        "interacciones_totales": 13,
+        "reacciones_totales": 10,
         "comentarios_totales": 0,
-        "compartidos_totales": 7,
+        "compartidos_totales": 3,
         "programados_en_servidores_meta": 100,
         "total_publicaciones_sistema": 176
       },
@@ -946,10 +904,43 @@
         },
         {
           "fecha": "12 Oct",
-          "seguidores": 1706
+          "seguidores": 1719
         }
       ],
       "ultimos_posts_publicados": [
+        {
+          "id": "1375923958937880_122121516519512707",
+          "url": "https://www.facebook.com/1375923958937880_122121516519512707",
+          "mensaje": "Los que más hablan de honor son los primeros en traicionarlo \n\nQuien presume su lealtad, su palabra y su integridad a cada momento suele est",
+          "fecha": "2026-11-28T20:23:44+0000",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
+        },
+        {
+          "id": "1375923958937880_122121460629512707",
+          "url": "https://www.facebook.com/1375923958937880_122121460629512707",
+          "mensaje": "El éxito no se perdona. Prepárate para lo que viene con él 🥀\n\nEl éxito no se perdona. Prepárate para ello. 🏔️\n\nCuando empiezas a avanzar, ",
+          "fecha": "2026-11-28T15:19:11+0000",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
+        },
+        {
+          "id": "1375923958937880_122121364569512707",
+          "url": "https://www.facebook.com/1375923958937880_122121364569512707",
+          "mensaje": "Lecciones de Sabios Antiguos #09. Séneca observaba con lucidez cómo la mente humana posee la capacidad destructiva de vivir tragedias que ja",
+          "fecha": "2026-11-28T05:38:14+0000",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
+        },
         {
           "id": "1375923958937880_122121344937512707",
           "url": "https://www.facebook.com/1375923958937880_122121344937512707",
@@ -966,7 +957,7 @@
           "url": "https://www.facebook.com/1375923958937880_122121344271512707",
           "mensaje": "En los buenos tiempos te rodean los útiles. En los malos, solo los leales \n\nCuando te va bien, hay mucha gente cerca: te llaman, te invitan ",
           "fecha": "2026-11-28T04:35:44+0000",
-          "reacciones": 2,
+          "reacciones": 3,
           "comentarios": 0,
           "compartidos": 0,
           "tipo": "post",
@@ -979,7 +970,7 @@
           "fecha": "2026-11-27T23:14:54+0000",
           "reacciones": 1,
           "comentarios": 0,
-          "compartidos": 2,
+          "compartidos": 1,
           "tipo": "post",
           "estado": "publicado"
         },
@@ -1023,7 +1014,7 @@
           "fecha": "2026-11-27T14:45:23+0000",
           "reacciones": 0,
           "comentarios": 0,
-          "compartidos": 2,
+          "compartidos": 1,
           "tipo": "post",
           "estado": "publicado"
         },
@@ -1078,7 +1069,7 @@
           "fecha": "2026-11-26T22:45:56+0000",
           "reacciones": 0,
           "comentarios": 0,
-          "compartidos": 1,
+          "compartidos": 0,
           "tipo": "post",
           "estado": "publicado"
         },
@@ -1144,7 +1135,7 @@
           "fecha": "2026-11-25T23:09:33+0000",
           "reacciones": 0,
           "comentarios": 0,
-          "compartidos": 1,
+          "compartidos": 0,
           "tipo": "post",
           "estado": "publicado"
         },
@@ -1180,42 +1171,30 @@
           "compartidos": 0,
           "tipo": "post",
           "estado": "publicado"
-        },
-        {
-          "id": "1375923958937880_122120634891512707",
-          "url": "https://www.facebook.com/1375923958937880_122120634891512707",
-          "mensaje": "Si alguien te muestra su debilidad, te está dando poder. Úsalo con cuidado 🗝️\n\nCuando alguien te cuenta su miedo, su secreto o su punto déb",
-          "fecha": "2026-11-25T16:43:56+0000",
-          "reacciones": 0,
-          "comentarios": 0,
-          "compartidos": 0,
-          "tipo": "post",
-          "estado": "publicado"
-        },
-        {
-          "id": "1375923958937880_122120474637512707",
-          "url": "https://www.facebook.com/1375923958937880_122120474637512707",
-          "mensaje": "Psicología & Estrategia #07\n\nCarl Jung advertía que la mayoría de las personas confunden la incapacidad de hacer daño con la bondad moral. S",
-          "fecha": "2026-11-25T06:13:32+0000",
-          "reacciones": 0,
-          "comentarios": 0,
-          "compartidos": 0,
-          "tipo": "post",
-          "estado": "publicado"
-        },
-        {
-          "id": "1375923958937880_122120426223512707",
-          "url": "https://www.facebook.com/1375923958937880_122120426223512707",
-          "mensaje": "Lecciones de Sabios Antiguos #06 🏛️\n\nAlejandro Magno, el hombre más poderoso de su época, se paró ante Diógenes y le ofreció concederle cua",
-          "fecha": "2026-11-25T01:30:17+0000",
-          "reacciones": 0,
-          "comentarios": 0,
-          "compartidos": 0,
-          "tipo": "post",
-          "estado": "publicado"
         }
       ],
       "proximos_programados_meta": [
+        {
+          "id": "1375923958937880_122121517371512707",
+          "url": "https://www.facebook.com/1375923958937880_122121517371512707",
+          "mensaje": "🏛️ LEY DE LA INTELIGENCIA SILENCIOSA 🏛️\n\"HABLA MENOS DE LO NECESARIO Y SABRÁS TODO LO QUE LOS DEMÁS CALLAN\"\n\nEn un mundo lleno de charlata",
+          "fecha_programada": "2026-12-26T17:30:00.000Z",
+          "estado": "programado_en_meta"
+        },
+        {
+          "id": "1375923958937880_122121517323512707",
+          "url": "https://www.facebook.com/1375923958937880_122121517323512707",
+          "mensaje": "⚔️ MENTALIDAD ERRÓNEA: EL EXIGENTE CON OTROS, FLOJO CONSIGO vs MENTALIDAD DE ACERO ⚔️\n\n\"EL LIDERAZGO NO SE IMPONE CON GRITOS; EL LIDERAZGO S",
+          "fecha_programada": "2026-12-26T12:30:00.000Z",
+          "estado": "programado_en_meta"
+        },
+        {
+          "id": "1375923958937880_122121517263512707",
+          "url": "https://www.facebook.com/1375923958937880_122121517263512707",
+          "mensaje": "⚔️ REGLA INQUEBRANTABLE #26: \"EL CONFORMISMO ES UN VENENO CON SABOR A TRANQUILIDAD\" ⚔️\n\n¡DESPIERTA! Tu cama no es un refugio, es una trampa ",
+          "fecha_programada": "2026-12-26T07:00:00.000Z",
+          "estado": "programado_en_meta"
+        },
         {
           "id": "1375923958937880_122121271335512707",
           "url": "https://www.facebook.com/1375923958937880_122121271335512707",
@@ -1893,27 +1872,6 @@
           "url": "https://www.facebook.com/1375923958937880_122115944043512707",
           "mensaje": "🌙 AUDITORÍA DE CIERRE DE DÍA 🌙\n\n\"¿HOY FUISTE EL ARQUITECTO DE TU FUTURO O SOLO PERDISTE OTRO DÍA EN LA MEDIOCRIDAD?\"\n\nLlegó la noche. Las ",
           "fecha_programada": "2026-12-02T01:30:00.000Z",
-          "estado": "programado_en_meta"
-        },
-        {
-          "id": "1375923958937880_122115943995512707",
-          "url": "https://www.facebook.com/1375923958937880_122115943995512707",
-          "mensaje": "🏛️ LEY DEL SILENCIO Y ENFOQUE 🏛️\n\"NUNCA REVELES TUS PLANES HASTA QUE TUS RESULTADOS HAGAN RUIDO\"\n\nEn un mundo lleno de charlatanes y perso",
-          "fecha_programada": "2026-12-01T21:30:00.000Z",
-          "estado": "programado_en_meta"
-        },
-        {
-          "id": "1375923958937880_122115943947512707",
-          "url": "https://www.facebook.com/1375923958937880_122115943947512707",
-          "mensaje": "⚔️ MENTALIDAD ERRÓNEA: EL ADICTO A LA COMODIDAD vs MENTALIDAD DE ACERO ⚔️\n\n\"LA COMODIDAD ES LA TUMBA DONDE MUEREN LOS HOMBRES SIN PROPÓSITO.",
-          "fecha_programada": "2026-12-01T16:30:00.000Z",
-          "estado": "programado_en_meta"
-        },
-        {
-          "id": "1375923958937880_122115943899512707",
-          "url": "https://www.facebook.com/1375923958937880_122115943899512707",
-          "mensaje": "⚔️ REGLA INQUEBRANTABLE #01: \"GANA LA PRIMERA HORA Y CONQUISTARÁS EL DÍA ENTERO\" ⚔️\n\n¡DESPIERTA! Tu cama no es un refugio, es una trampa si ",
-          "fecha_programada": "2026-12-01T11:00:00.000Z",
           "estado": "programado_en_meta"
         }
       ],
