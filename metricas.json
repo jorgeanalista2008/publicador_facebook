@@ -5,22 +5,22 @@
     "categoria": "Animals & Pets",
     "seguidores": 46,
     "seguidos": 3,
-    "personas_hablando": 28,
-    "foto_perfil": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/825286629_28604489712564817_7866327839881392565_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=lbUvmyMQDxgQ7kNvwHx2qBu&_nc_oc=Ado_JMeAK5wv0ZPNP-wyrSSMOmfDJb8RKih-t32zwDrc2iTzwiDmBluWWOD0VWBADIM&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&edm=AJdBtusEAAAA&_nc_gid=fVYQD5TaEcWUSwnd7GX5Fg&_nc_tpa=Q5bMBQK5ILbW0pFMPrxSh3RhXXOqg9P96R9QE5dT20tTbSyP3v9BpIIwb8O6vuQyq504t9je9mi9Vtoggg&oh=00_AQV9TRNSmjgNfM3jXBxH2ExoZmDvNukf2P5vdctPZE6m2Q&oe=6B1145EB",
-    "ultima_actualizacion": "2026-11-29T01:30:20.171Z"
+    "personas_hablando": 25,
+    "foto_perfil": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/825286629_28604489712564817_7866327839881392565_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=lbUvmyMQDxgQ7kNvwGqliyN&_nc_oc=AdoFudX-uI569_WY1NzY-XSvvujO1sUyj2XjvFwyaRrYmDZUyLme0paZ1KhQgM-rP6s&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&edm=AJdBtusEAAAA&_nc_gid=pOIrMtwjQF4QAT8XRMeLSA&_nc_tpa=Q5bMBQJSyZ5IXkusXPQaWixJcX4v1uMGrW04KP9W1oEXNE5dAn4h6gIwu5u50AofPn2lzR-uuBrc7uQMxA&oh=00_AQUvPmHIqYe2992wWj_LLR4lzM_70pJ5ugt7bgkoqrq0bw&oe=6B11B66B",
+    "ultima_actualizacion": "2026-11-29T09:20:33.514Z"
   },
   "resumen_kpis": {
     "total_seguidores": 46,
     "seguidores_detalle": "46 seguidores • 3 seguidos",
     "crecimiento_semanal": "+35%",
     "seguidores_nuevos_semana": 7,
-    "personas_hablando": 28,
+    "personas_hablando": 25,
     "alcance_estimado": 828,
     "interacciones_totales": 0,
     "reacciones_totales": 0,
     "comentarios_totales": 0,
     "compartidos_totales": 0,
-    "programados_en_servidores_meta": 8,
+    "programados_en_servidores_meta": 7,
     "total_publicaciones_sistema": 120
   },
   "rendimiento_por_horario": [
@@ -68,6 +68,17 @@
     }
   ],
   "ultimos_posts_publicados": [
+    {
+      "id": "1367888553074849_122113923207507613",
+      "url": "https://www.facebook.com/1367888553074849_122113923207507613",
+      "mensaje": "«Sufrimos más a menudo por la imaginación que por la realidad». — Séneca 🏛️📜\n\n¿Cuántas noches te has quedado despierto creando escenarios ",
+      "fecha": "2026-11-29T08:00:03+0000",
+      "reacciones": 0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "tipo": "post",
+      "estado": "publicado"
+    },
     {
       "id": "1367888553074849_122113544049507613",
       "url": "https://www.facebook.com/1367888553074849_122113544049507613",
@@ -331,17 +342,6 @@
       "compartidos": 0,
       "tipo": "post",
       "estado": "publicado"
-    },
-    {
-      "id": "1367888553074849_122110829271507613",
-      "url": "https://www.facebook.com/1367888553074849_122110829271507613",
-      "mensaje": "Eran las 6:30 de la mañana cuando el doctor Fernando llegó a abrir la clínica veterinaria. Atado a la aldaba metálica de la entrada había un",
-      "fecha": "2026-11-22T20:30:00+0000",
-      "reacciones": 0,
-      "comentarios": 0,
-      "compartidos": 0,
-      "tipo": "post",
-      "estado": "publicado"
     }
   ],
   "proximos_programados_meta": [
@@ -393,13 +393,6 @@
       "mensaje": "Don Aurelio vio cómo cerraron la maderería para siempre y pusieron cinta amarilla de clausura. Al guardia de seguridad le liquidaron su suel",
       "fecha_programada": "2026-11-29T12:30:00.000Z",
       "estado": "programado_en_meta"
-    },
-    {
-      "id": "1367888553074849_122113923207507613",
-      "url": "https://www.facebook.com/1367888553074849_122113923207507613",
-      "mensaje": "«Sufrimos más a menudo por la imaginación que por la realidad». — Séneca 🏛️📜\n\n¿Cuántas noches te has quedado despierto creando escenarios ",
-      "fecha_programada": "2026-11-29T08:00:00.000Z",
-      "estado": "programado_en_meta"
     }
   ],
   "instagram": {
@@ -408,7 +401,7 @@
     "name": "Huellas con propósito",
     "followers": 1,
     "media_count": 15,
-    "picture": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/846964896_18127515184894503_9206256640984781246_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=qnRcPAWq1jcQ7kNvwExuYgn&_nc_oc=AdpM-ozf7sDtpQaZdh4Cr6CA79n8h4b0alTAN8sTyH482wv7E_nNn_bmghs0s79KKB0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=LUZLOYOfRtojOhM-8pPiHQ&oh=00_AQUb_1DeO9vHoz29tmAklidpKcRhEYuu5CYj2thIrCzGuA&oe=6B1150EE"
+    "picture": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/846964896_18127515184894503_9206256640984781246_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=qnRcPAWq1jcQ7kNvwGFupy3&_nc_oc=AdqV3jRS-PWjiv09Hzxh4jPCRhMjUrP5GFkhayjM7qjrVBhC-e0yqkjs88ARpxzC3NI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=oNQYu-x0ng5Wf0z5HILY6g&oh=00_AQWaLo9RNQtunB0I2f-wQzHW82w_UixChMPBIGv_9I4wTA&oe=6B11C16E"
   },
   "paginas": {
     "1367888553074849": {
@@ -418,22 +411,22 @@
         "categoria": "Animals & Pets",
         "seguidores": 46,
         "seguidos": 3,
-        "personas_hablando": 28,
-        "foto_perfil": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/825286629_28604489712564817_7866327839881392565_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=lbUvmyMQDxgQ7kNvwHx2qBu&_nc_oc=Ado_JMeAK5wv0ZPNP-wyrSSMOmfDJb8RKih-t32zwDrc2iTzwiDmBluWWOD0VWBADIM&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&edm=AJdBtusEAAAA&_nc_gid=fVYQD5TaEcWUSwnd7GX5Fg&_nc_tpa=Q5bMBQK5ILbW0pFMPrxSh3RhXXOqg9P96R9QE5dT20tTbSyP3v9BpIIwb8O6vuQyq504t9je9mi9Vtoggg&oh=00_AQV9TRNSmjgNfM3jXBxH2ExoZmDvNukf2P5vdctPZE6m2Q&oe=6B1145EB",
-        "ultima_actualizacion": "2026-11-29T01:30:20.171Z"
+        "personas_hablando": 25,
+        "foto_perfil": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/825286629_28604489712564817_7866327839881392565_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=lbUvmyMQDxgQ7kNvwGqliyN&_nc_oc=AdoFudX-uI569_WY1NzY-XSvvujO1sUyj2XjvFwyaRrYmDZUyLme0paZ1KhQgM-rP6s&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&edm=AJdBtusEAAAA&_nc_gid=pOIrMtwjQF4QAT8XRMeLSA&_nc_tpa=Q5bMBQJSyZ5IXkusXPQaWixJcX4v1uMGrW04KP9W1oEXNE5dAn4h6gIwu5u50AofPn2lzR-uuBrc7uQMxA&oh=00_AQUvPmHIqYe2992wWj_LLR4lzM_70pJ5ugt7bgkoqrq0bw&oe=6B11B66B",
+        "ultima_actualizacion": "2026-11-29T09:20:33.514Z"
       },
       "resumen_kpis": {
         "total_seguidores": 46,
         "seguidores_detalle": "46 seguidores • 3 seguidos",
         "crecimiento_semanal": "+35%",
         "seguidores_nuevos_semana": 7,
-        "personas_hablando": 28,
+        "personas_hablando": 25,
         "alcance_estimado": 828,
         "interacciones_totales": 0,
         "reacciones_totales": 0,
         "comentarios_totales": 0,
         "compartidos_totales": 0,
-        "programados_en_servidores_meta": 8,
+        "programados_en_servidores_meta": 7,
         "total_publicaciones_sistema": 120
       },
       "rendimiento_por_horario": [
@@ -481,6 +474,17 @@
         }
       ],
       "ultimos_posts_publicados": [
+        {
+          "id": "1367888553074849_122113923207507613",
+          "url": "https://www.facebook.com/1367888553074849_122113923207507613",
+          "mensaje": "«Sufrimos más a menudo por la imaginación que por la realidad». — Séneca 🏛️📜\n\n¿Cuántas noches te has quedado despierto creando escenarios ",
+          "fecha": "2026-11-29T08:00:03+0000",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
+        },
         {
           "id": "1367888553074849_122113544049507613",
           "url": "https://www.facebook.com/1367888553074849_122113544049507613",
@@ -744,17 +748,6 @@
           "compartidos": 0,
           "tipo": "post",
           "estado": "publicado"
-        },
-        {
-          "id": "1367888553074849_122110829271507613",
-          "url": "https://www.facebook.com/1367888553074849_122110829271507613",
-          "mensaje": "Eran las 6:30 de la mañana cuando el doctor Fernando llegó a abrir la clínica veterinaria. Atado a la aldaba metálica de la entrada había un",
-          "fecha": "2026-11-22T20:30:00+0000",
-          "reacciones": 0,
-          "comentarios": 0,
-          "compartidos": 0,
-          "tipo": "post",
-          "estado": "publicado"
         }
       ],
       "proximos_programados_meta": [
@@ -806,13 +799,6 @@
           "mensaje": "Don Aurelio vio cómo cerraron la maderería para siempre y pusieron cinta amarilla de clausura. Al guardia de seguridad le liquidaron su suel",
           "fecha_programada": "2026-11-29T12:30:00.000Z",
           "estado": "programado_en_meta"
-        },
-        {
-          "id": "1367888553074849_122113923207507613",
-          "url": "https://www.facebook.com/1367888553074849_122113923207507613",
-          "mensaje": "«Sufrimos más a menudo por la imaginación que por la realidad». — Séneca 🏛️📜\n\n¿Cuántas noches te has quedado despierto creando escenarios ",
-          "fecha_programada": "2026-11-29T08:00:00.000Z",
-          "estado": "programado_en_meta"
         }
       ],
       "instagram": {
@@ -821,7 +807,7 @@
         "name": "Huellas con propósito",
         "followers": 1,
         "media_count": 15,
-        "picture": "https://scontent-iad3-2.xx.fbcdn.net/v/t51.82787-15/846964896_18127515184894503_9206256640984781246_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=qnRcPAWq1jcQ7kNvwExuYgn&_nc_oc=AdpM-ozf7sDtpQaZdh4Cr6CA79n8h4b0alTAN8sTyH482wv7E_nNn_bmghs0s79KKB0&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=LUZLOYOfRtojOhM-8pPiHQ&oh=00_AQUb_1DeO9vHoz29tmAklidpKcRhEYuu5CYj2thIrCzGuA&oe=6B1150EE"
+        "picture": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/846964896_18127515184894503_9206256640984781246_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=qnRcPAWq1jcQ7kNvwGFupy3&_nc_oc=AdqV3jRS-PWjiv09Hzxh4jPCRhMjUrP5GFkhayjM7qjrVBhC-e0yqkjs88ARpxzC3NI&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AJ-jyNUEAAAA&_nc_gid=oNQYu-x0ng5Wf0z5HILY6g&oh=00_AQWaLo9RNQtunB0I2f-wQzHW82w_UixChMPBIGv_9I4wTA&oe=6B11C16E"
       }
     },
     "1375923958937880": {
@@ -829,23 +815,23 @@
         "id": "1375923958937880",
         "nombre": "Metalidad de Acero",
         "categoria": "Digital creator",
-        "seguidores": 1730,
+        "seguidores": 1771,
         "seguidos": 0,
         "personas_hablando": 572,
-        "foto_perfil": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/840874239_28641464222200699_8608299845012300889_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=Q2ZZOpT4GpsQ7kNvwEkn-GK&_nc_oc=AdqNO60h7Q0tI2EGcbkGJYuLEskqoKFWTsx8YhaG8JrlYYqH1kSOm1a1DdPWwKF-2Bk&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&edm=AJdBtusEAAAA&_nc_gid=V9d44hQvY8NX7Ykvk59FEQ&_nc_tpa=Q5bMBQK7RoeY3_PQd77FP3JZ7d3J7m89tt_YMnqqgA3prmmMOOFUQfb3WvLbTDXQ_A8oaPMOzlVdbP7sPg&oh=00_AQWQoFLdxzO2X1Fr_6QknAGnLCVX1e366xbhfa5gt8s6Wg&oe=6B1146CB",
-        "ultima_actualizacion": "2026-11-29T01:30:21.658Z"
+        "foto_perfil": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/840874239_28641464222200699_8608299845012300889_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=Q2ZZOpT4GpsQ7kNvwFbsgD1&_nc_oc=Adq5UX4ARJYo4BbajtSaBJxtWcED1vMZhwITUibNmjoXLVq1rXOwf17F87q6-I53zcU&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AJdBtusEAAAA&_nc_gid=FwicLveaFxe6-tGWC8kgQQ&_nc_tpa=Q5bMBQLKXEIO5855O5wQSQ87qVZvowvQ7DoLMMjmHQQGP_U20N6t4_-GwGovX9RgEe3qExipZYZGzlcZww&oh=00_AQUz6M7wvHaJxYORy97jzBLwKe1BSJID1wOFYcBalid6hA&oe=6B11B74B",
+        "ultima_actualizacion": "2026-11-29T09:20:34.691Z"
       },
       "resumen_kpis": {
-        "total_seguidores": 1730,
-        "seguidores_detalle": "1730 seguidores • 0 seguidos",
+        "total_seguidores": 1771,
+        "seguidores_detalle": "1771 seguidores • 0 seguidos",
         "crecimiento_semanal": "+100%",
-        "seguidores_nuevos_semana": 1730,
+        "seguidores_nuevos_semana": 1771,
         "personas_hablando": 572,
-        "alcance_estimado": 31140,
-        "interacciones_totales": 15,
-        "reacciones_totales": 8,
+        "alcance_estimado": 31878,
+        "interacciones_totales": 18,
+        "reacciones_totales": 12,
         "comentarios_totales": 0,
-        "compartidos_totales": 7,
+        "compartidos_totales": 6,
         "programados_en_servidores_meta": 100,
         "total_publicaciones_sistema": 176
       },
@@ -890,15 +876,15 @@
         },
         {
           "fecha": "12 Oct",
-          "seguidores": 1730
+          "seguidores": 1771
         }
       ],
       "ultimos_posts_publicados": [
         {
-          "id": "1375923958937880_122121561723512707",
-          "url": "https://www.facebook.com/1375923958937880_122121561723512707",
-          "mensaje": "La paciencia es el arma de quien sabe esperar su momento ⏳\n\nMientras unos actúan sin pensar y se desgastan en cada batalla, otros observan, ",
-          "fecha": "2026-11-29T01:12:23+0000",
+          "id": "1375923958937880_122121601659512707",
+          "url": "https://www.facebook.com/1375923958937880_122121601659512707",
+          "mensaje": "Verdades Incómodas #05: La sociedad moderna ha santificado la agitación. Confundimos el agotamiento diario con el progreso real, corriendo e",
+          "fecha": "2026-11-29T04:44:57+0000",
           "reacciones": 0,
           "comentarios": 0,
           "compartidos": 0,
@@ -932,9 +918,9 @@
           "url": "https://www.facebook.com/1375923958937880_122121516519512707",
           "mensaje": "Los que más hablan de honor son los primeros en traicionarlo \n\nQuien presume su lealtad, su palabra y su integridad a cada momento suele est",
           "fecha": "2026-11-28T20:23:44+0000",
-          "reacciones": 0,
+          "reacciones": 2,
           "comentarios": 0,
-          "compartidos": 0,
+          "compartidos": 1,
           "tipo": "post",
           "estado": "publicado"
         },
@@ -943,7 +929,7 @@
           "url": "https://www.facebook.com/1375923958937880_122121460629512707",
           "mensaje": "El éxito no se perdona. Prepárate para lo que viene con él 🥀\n\nEl éxito no se perdona. Prepárate para ello. 🏔️\n\nCuando empiezas a avanzar, ",
           "fecha": "2026-11-28T15:19:11+0000",
-          "reacciones": 0,
+          "reacciones": 1,
           "comentarios": 0,
           "compartidos": 0,
           "tipo": "post",
@@ -965,9 +951,9 @@
           "url": "https://www.facebook.com/1375923958937880_122121344937512707",
           "mensaje": "En los buenos tiempos te rodean los útiles. En los malos, solo los leales \n\nCuando te va bien, hay mucha gente cerca: te llaman, te invitan ",
           "fecha": "2026-11-28T04:35:53+0000",
-          "reacciones": 0,
+          "reacciones": 1,
           "comentarios": 0,
-          "compartidos": 0,
+          "compartidos": 1,
           "tipo": "post",
           "estado": "publicado"
         },
@@ -979,17 +965,6 @@
           "reacciones": 3,
           "comentarios": 0,
           "compartidos": 0,
-          "tipo": "post",
-          "estado": "publicado"
-        },
-        {
-          "id": "1375923958937880_122121285243512707",
-          "url": "https://www.facebook.com/1375923958937880_122121285243512707",
-          "mensaje": "Antes de confiar en alguien, mira cómo trata a quien no le sirve \n\nTodos son amables con quien pueden sacar algo: un jefe, un cliente o algu",
-          "fecha": "2026-11-27T23:14:54+0000",
-          "reacciones": 1,
-          "comentarios": 0,
-          "compartidos": 2,
           "tipo": "post",
           "estado": "publicado"
         },
@@ -1020,31 +995,9 @@
           "url": "https://www.facebook.com/1375923958937880_122121256689512707",
           "mensaje": "Publicación",
           "fecha": "2026-11-27T20:06:14+0000",
-          "reacciones": 1,
-          "comentarios": 0,
-          "compartidos": 1,
-          "tipo": "post",
-          "estado": "publicado"
-        },
-        {
-          "id": "1375923958937880_122121191733512707",
-          "url": "https://www.facebook.com/1375923958937880_122121191733512707",
-          "mensaje": "Nunca discutas con quien ya decidió no entenderte \n\nHay personas que no discuten para aprender ni para llegar a un acuerdo. Discuten para ga",
-          "fecha": "2026-11-27T14:45:23+0000",
-          "reacciones": 0,
+          "reacciones": 2,
           "comentarios": 0,
           "compartidos": 2,
-          "tipo": "post",
-          "estado": "publicado"
-        },
-        {
-          "id": "1375923958937880_122121155007512707",
-          "url": "https://www.facebook.com/1375923958937880_122121155007512707",
-          "mensaje": "Te tratan como enseñaste a qué te trataran.\n#MentalidadDeAcero",
-          "fecha": "2026-11-27T12:36:23+0000",
-          "reacciones": 0,
-          "comentarios": 0,
-          "compartidos": 0,
           "tipo": "post",
           "estado": "publicado"
         },
@@ -1086,9 +1039,9 @@
           "url": "https://www.facebook.com/1375923958937880_122120989851512707",
           "mensaje": "Verdades Incómodas #04 🧠\n\nLa comodidad excesiva es una anestesia que está atrofiando la arquitectura de tu voluntad.\n\nDurante años, nos con",
           "fecha": "2026-11-26T22:45:56+0000",
-          "reacciones": 0,
+          "reacciones": 1,
           "comentarios": 0,
-          "compartidos": 1,
+          "compartidos": 2,
           "tipo": "post",
           "estado": "publicado"
         },
@@ -1126,17 +1079,6 @@
           "estado": "publicado"
         },
         {
-          "id": "1375923958937880_122120841873512707",
-          "url": "https://www.facebook.com/1375923958937880_122120841873512707",
-          "mensaje": "A veces sentimos que el mundo se nos viene encima por un mal día en el trabajo, por un comentario hiriente o por una pequeña traición. Pero ",
-          "fecha": "2026-11-26T10:45:44+0000",
-          "reacciones": 1,
-          "comentarios": 0,
-          "compartidos": 0,
-          "tipo": "post",
-          "estado": "publicado"
-        },
-        {
           "id": "1375923958937880_122120784693512707",
           "url": "https://www.facebook.com/1375923958937880_122120784693512707",
           "mensaje": "Psicología & Estrategia #08. La mayoría de las personas confunden poner un límite con iniciar una argumentación. Creen que deben justificar ",
@@ -1146,20 +1088,16 @@
           "compartidos": 0,
           "tipo": "post",
           "estado": "publicado"
-        },
-        {
-          "id": "1375923958937880_122120713917512707",
-          "url": "https://www.facebook.com/1375923958937880_122120713917512707",
-          "mensaje": "\"LOS CARBONES SE DESINTEGRAN BAJO PRESIÓN; LOS DIAMANTES SE FORJAN EN ELLA.\"\n\nEl éxito es para los que asumen el 100% de responsabilidad y n",
-          "fecha": "2026-11-25T23:09:33+0000",
-          "reacciones": 0,
-          "comentarios": 0,
-          "compartidos": 1,
-          "tipo": "post",
-          "estado": "publicado"
         }
       ],
       "proximos_programados_meta": [
+        {
+          "id": "1375923958937880_122121650445512707",
+          "url": "https://www.facebook.com/1375923958937880_122121650445512707",
+          "mensaje": "⚔️ REGLA INQUEBRANTABLE #27: \"ENTRENA TU MENTE PARA ENCONTRAR SOLUCIONES, NO CULPABLES\" ⚔️\n\n¡DESPIERTA! Tu cama no es un refugio, es una tra",
+          "fecha_programada": "2026-12-27T07:00:00.000Z",
+          "estado": "programado_en_meta"
+        },
         {
           "id": "1375923958937880_122121566043512707",
           "url": "https://www.facebook.com/1375923958937880_122121566043512707",
@@ -1851,13 +1789,6 @@
           "url": "https://www.facebook.com/1375923958937880_122115944151512707",
           "mensaje": "⚔️ MENTALIDAD ERRÓNEA: EL CRÍTICO DE SILLÓN vs MENTALIDAD DE ACERO ⚔️\n\n\"EL CRÍTICO NUNCA TIENE UN MONUMENTO; EL QUE CONSTRUYE LA HISTORIA ES",
           "fecha_programada": "2026-12-02T16:30:00.000Z",
-          "estado": "programado_en_meta"
-        },
-        {
-          "id": "1375923958937880_122115944097512707",
-          "url": "https://www.facebook.com/1375923958937880_122115944097512707",
-          "mensaje": "⚔️ REGLA INQUEBRANTABLE #02: \"LA DISCIPLINA ES EL PUENTE ENTRE TUS METAS Y TUS LOGROS\" ⚔️\n\n¡DESPIERTA! Tu cama no es un refugio, es una tram",
-          "fecha_programada": "2026-12-02T11:00:00.000Z",
           "estado": "programado_en_meta"
         }
       ],
