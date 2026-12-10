@@ -7,7 +7,7 @@
     "seguidos": 3,
     "personas_hablando": 0,
     "foto_perfil": "",
-    "ultima_actualizacion": "2026-12-09T13:16:42.504Z"
+    "ultima_actualizacion": "2026-12-10T06:21:47.286Z"
   },
   "resumen_kpis": {
     "total_seguidores": 27,
@@ -1412,7 +1412,7 @@
         "seguidos": 3,
         "personas_hablando": 0,
         "foto_perfil": "",
-        "ultima_actualizacion": "2026-12-09T13:16:42.504Z"
+        "ultima_actualizacion": "2026-12-10T06:21:47.286Z"
       },
       "resumen_kpis": {
         "total_seguidores": 27,
@@ -2817,7 +2817,7 @@
         "seguidos": 0,
         "personas_hablando": 0,
         "foto_perfil": "",
-        "ultima_actualizacion": "2026-12-09T13:16:42.634Z"
+        "ultima_actualizacion": "2026-12-10T06:21:47.482Z"
       },
       "resumen_kpis": {
         "total_seguidores": 7,
@@ -2830,7 +2830,7 @@
         "reacciones_totales": 3,
         "comentarios_totales": 0,
         "compartidos_totales": 1,
-        "programados_en_servidores_meta": 83,
+        "programados_en_servidores_meta": 81,
         "total_publicaciones_sistema": 176
       },
       "rendimiento_por_horario": [
@@ -3834,23 +3834,31 @@
           "compartidos": 0,
           "tipo": "post",
           "estado": "publicado"
-        }
-      ],
-      "proximos_programados_meta": [
+        },
         {
           "id": "1375923958937880_87",
           "url": "https://www.facebook.com/1375923958937880",
-          "mensaje": "⏰ [Programado 2026-12-09 17:30] Estrategia: Ley de la Presencia Imponente - Tu postura y tu mirada dicen q...",
-          "fecha_programada": "2026-12-09T17:30:00Z",
-          "estado": "programado_en_meta"
+          "mensaje": "Estrategia: Ley de la Presencia Imponente - Tu postura y tu mirada dicen q...: 🏛️ LEY DE LA PRESENCIA IMPONENTE 🏛️ \"TU POSTURA Y TU MIRADA DICEN QUIÉN ERES ANTES DE QUE HABLES\"  En un mundo lleno d...",
+          "fecha": "2026-12-09T17:30:00.000Z",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
         },
         {
           "id": "1375923958937880_88",
           "url": "https://www.facebook.com/1375923958937880",
-          "mensaje": "⏰ [Programado 2026-12-09 21:30] Auditoría: ¿Hablaste más de lo que hiciste o tus re...",
-          "fecha_programada": "2026-12-09T21:30:00Z",
-          "estado": "programado_en_meta"
-        },
+          "mensaje": "Auditoría: ¿Hablaste más de lo que hiciste o tus re...: 🌙 AUDITORÍA DE CIERRE DE DÍA 🌙  \"¿HABLASTE MÁS DE LO QUE HICISTE O TUS RESULTADOS HABLARON CON TANTA FUERZA QUE CALLAR...",
+          "fecha": "2026-12-09T21:30:00.000Z",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
+        }
+      ],
+      "proximos_programados_meta": [
         {
           "id": "122116180239512707",
           "url": "https://www.facebook.com/122116180239512707",
