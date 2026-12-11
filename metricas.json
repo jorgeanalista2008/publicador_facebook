@@ -7,7 +7,7 @@
     "seguidos": 3,
     "personas_hablando": 0,
     "foto_perfil": "",
-    "ultima_actualizacion": "2026-12-10T06:21:47.286Z"
+    "ultima_actualizacion": "2026-12-11T06:02:21.901Z"
   },
   "resumen_kpis": {
     "total_seguidores": 27,
@@ -1412,7 +1412,7 @@
         "seguidos": 3,
         "personas_hablando": 0,
         "foto_perfil": "",
-        "ultima_actualizacion": "2026-12-10T06:21:47.286Z"
+        "ultima_actualizacion": "2026-12-11T06:02:21.901Z"
       },
       "resumen_kpis": {
         "total_seguidores": 27,
@@ -2817,7 +2817,7 @@
         "seguidos": 0,
         "personas_hablando": 0,
         "foto_perfil": "",
-        "ultima_actualizacion": "2026-12-10T06:21:47.482Z"
+        "ultima_actualizacion": "2026-12-11T06:02:22.030Z"
       },
       "resumen_kpis": {
         "total_seguidores": 7,
@@ -2830,7 +2830,7 @@
         "reacciones_totales": 3,
         "comentarios_totales": 0,
         "compartidos_totales": 1,
-        "programados_en_servidores_meta": 81,
+        "programados_en_servidores_meta": 77,
         "total_publicaciones_sistema": 176
       },
       "rendimiento_por_horario": [
@@ -3856,37 +3856,53 @@
           "compartidos": 0,
           "tipo": "post",
           "estado": "publicado"
-        }
-      ],
-      "proximos_programados_meta": [
+        },
         {
           "id": "122116180239512707",
           "url": "https://www.facebook.com/122116180239512707",
-          "mensaje": "⏰ [Programado 2026-12-10 07:00] Regla Inquebrantable #10: Tus excusas no pagan las cuentas ni...",
-          "fecha_programada": "2026-12-10T07:00:00Z",
-          "estado": "programado_en_meta"
+          "mensaje": "Regla Inquebrantable #10: Tus excusas no pagan las cuentas ni...: ⚔️ REGLA INQUEBRANTABLE #10: \"TUS EXCUSAS NO PAGAN LAS CUENTAS NI CONSTRUYEN IMPERIOS\" ⚔️  ¡DESPIERTA! Tu cama no es un ...",
+          "fecha": "2026-12-10T07:00:00.000Z",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
         },
         {
           "id": "122116180335512707",
           "url": "https://www.facebook.com/122116180335512707",
-          "mensaje": "⏰ [Programado 2026-12-10 12:30] Contraste: El Derrotista Prematuro vs Mentalidad de Acero",
-          "fecha_programada": "2026-12-10T12:30:00Z",
-          "estado": "programado_en_meta"
+          "mensaje": "Contraste: El Derrotista Prematuro vs Mentalidad de Acero: ⚔️ MENTALIDAD ERRÓNEA: EL DERROTISTA PREMATURO vs MENTALIDAD DE ACERO ⚔️  \"CAERSE ESTÁ PERMITIDO; QUEDARSE EN EL PISO ES...",
+          "fecha": "2026-12-10T12:30:00.000Z",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
         },
         {
           "id": "122116180557512707",
           "url": "https://www.facebook.com/122116180557512707",
-          "mensaje": "⏰ [Programado 2026-12-10 17:30] Estrategia: Ley de la Propiedad Extrema - Todo lo que pasa en tu reino e...",
-          "fecha_programada": "2026-12-10T17:30:00Z",
-          "estado": "programado_en_meta"
+          "mensaje": "Estrategia: Ley de la Propiedad Extrema - Todo lo que pasa en tu reino e...: 🏛️ LEY DE LA PROPIEDAD EXTREMA 🏛️ \"TODO LO QUE PASA EN TU REINO ES TU ABSOLUTA RESPONSABILIDAD\"  En un mundo lleno de ...",
+          "fecha": "2026-12-10T17:30:00.000Z",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
         },
         {
           "id": "122116261191512707",
           "url": "https://www.facebook.com/122116261191512707",
-          "mensaje": "⏰ [Programado 2026-12-10 21:30] Auditoría: ¿Te quejaste de algo que estaba 100% baj...",
-          "fecha_programada": "2026-12-10T21:30:00Z",
-          "estado": "programado_en_meta"
-        },
+          "mensaje": "Auditoría: ¿Te quejaste de algo que estaba 100% baj...: 🌙 AUDITORÍA DE CIERRE DE DÍA 🌙  \"¿TE QUEJASTE DE ALGO QUE ESTABA 100% BAJO TU CONTROL SOLUCIONAR?\"  Llegó la noche. La...",
+          "fecha": "2026-12-10T21:30:00.000Z",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
+        }
+      ],
+      "proximos_programados_meta": [
         {
           "id": "122116394841512707",
           "url": "https://www.facebook.com/122116394841512707",
