@@ -70,22 +70,22 @@ function cargarCredenciales(paginaCfg) {
   return { token, pageId };
 }
 
-function aUnixTimestamp(fechaStr, horaStr) {
+function aUnixTimestamp(fechaStr, horaStr, offset = '') {
   // Manejo de zona horaria: si no tiene offset, asumir hora local/servidor
-  const dt = new Date(`${fechaStr}T${horaStr}:00`);
+  const dt = new Date(`${fechaStr}T${horaStr}:00${offset}`);
   return Math.floor(dt.getTime() / 1000);
 }
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-async function procesarPagina(paginaCfg) {
+async function procesarPagina(paginaCfg, planificar) {
   console.log('\n' + '='.repeat(65));
   console.log(`📌 PROCESANDO PÁGINA: ${paginaCfg.nombre.toUpperCase()}`);
   console.log('='.repeat(65));
 
   const { token, pageId } = cargarCredenciales(paginaCfg);
 
-  if (!token || !pageId) {
+  if (!planificar && (!token || !pageId)) {
     console.warn(`⚠️ Credenciales no encontradas para ${paginaCfg.nombre} (${paginaCfg.idEnvKey} / ${paginaCfg.tokenEnvKey}). Omitiendo.`);
     return { exitos: 0, pendientesRestantes: 0, fueraDeVentana: 0 };
   }
@@ -122,10 +122,11 @@ async function procesarPagina(paginaCfg) {
 
   let exitos = 0;
   let fueraDeVentana = 0;
+  let listos = 0;
 
   for (let i = 0; i < pendientes.length; i++) {
     const p = pendientes[i];
-    const ts = aUnixTimestamp(p.fecha, p.hora);
+    const ts = aUnixTimestamp(p.fecha, p.hora, p.offset_utc);
 
     // 1. Validar si está en el pasado o a menos de 10 min
     if (ts < minSchedTs) {
@@ -143,6 +144,12 @@ async function procesarPagina(paginaCfg) {
     process.stdout.write(`[Programando Meta] #${String(p.id).padStart(3, '0')} | ${p.fecha} ${p.hora} | ${tituloCorto}... `);
 
     const imgFullPath = paginaCfg.resolverRutaImagen(p);
+    if (planificar) {
+      const existeImagen = fs.existsSync(imgFullPath);
+      if (existeImagen) listos++;
+      console.log(existeImagen ? `Listo (${new Date(ts * 1000).toISOString()})` : 'Falta la imagen');
+      continue;
+    }
     const caption = paginaCfg.formatearTexto(p);
     const url = `https://graph.facebook.com/v19.0/${pageId}/photos`;
 
@@ -196,6 +203,11 @@ async function procesarPagina(paginaCfg) {
     await sleep(2500); // Pausa amigable de 2.5s para respetar rate limits de Meta
   }
 
+  if (planificar) {
+    console.log(`Listos para enviar a Meta: ${listos}. Fuera de ventana: ${fueraDeVentana}.`);
+    return { exitos, fueraDeVentana, listos };
+  }
+
   // Guardado final asegurado
   fs.writeFileSync(paginaCfg.dataPath, JSON.stringify(posts, null, 2), 'utf-8');
 
@@ -207,6 +219,7 @@ async function procesarPagina(paginaCfg) {
 }
 
 async function main() {
+  const planificar = process.argv.includes('--planificar');
   console.log('='.repeat(70));
   console.log('🤖 SISTEMA UNIFICADO DE PUBLICACIÓN MULTI-PÁGINA FACEBOOK');
   console.log('   Páginas vinculadas: Huellas con Propósito & Metalidad de Acero');
@@ -216,10 +229,12 @@ async function main() {
   let totalEsperandoVentana = 0;
 
   for (const pag of PAGINAS) {
-    const res = await procesarPagina(pag);
+    const res = await procesarPagina(pag, planificar);
     totalExitos += res.exitos;
     totalEsperandoVentana += res.fueraDeVentana;
   }
+
+  if (planificar) return;
 
   console.log('\n' + '='.repeat(70));
   console.log('🎉 RESUMEN GLOBAL DE EJECUCIÓN MULTI-PÁGINA:');

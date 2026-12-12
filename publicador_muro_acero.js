@@ -146,8 +146,8 @@ function cargarCredenciales() {
     '1375923958937880';
 
   const token =
-    process.env.META_ACCESS_TOKEN_ACERO ||
-    cfg.PAGINAS?.mentalidad_de_acero?.token;
+    process.env.META_ACCESS_TOKEN_ACERO?.trim() ||
+    cfg.PAGINAS?.mentalidad_de_acero?.token?.trim();
 
   const geminiKey =
     process.env.GEMINI_API_KEY ||
@@ -404,6 +404,30 @@ async function main() {
   if (!token || !pageId) {
     console.error('❌ Error: Falta META_ACCESS_TOKEN_ACERO o PAGE_ID_ACERO.');
     process.exit(1);
+  }
+
+  if (/\s|["']/.test(token)) {
+    console.error('❌ META_ACCESS_TOKEN_ACERO debe contener solo el token de página, sin comillas, espacios ni prefijo Bearer.');
+    process.exit(1);
+  }
+
+  if (modoArg === 'verificar-token') {
+    const res = await fetch('https://graph.facebook.com/v19.0/me?fields=id', {
+      headers: { Authorization: `Bearer ${token}` }
+    });
+    const data = await res.json();
+
+    if (!res.ok) {
+      const codigo = data.error?.code ?? res.status;
+      console.error(`❌ Meta rechazó la verificación de META_ACCESS_TOKEN_ACERO (código ${codigo}).`);
+      process.exit(1);
+    }
+    if (data.id !== pageId) {
+      console.error('❌ El token corresponde a una cuenta distinta de PAGE_ID_ACERO.');
+      process.exit(1);
+    }
+    console.log('✅ Meta aceptó el token y confirmó que identifica a PAGE_ID_ACERO.');
+    return;
   }
 
   const historial = cargarHistorial();

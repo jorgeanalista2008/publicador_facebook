@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: 'Formato de publicación en vivo'
+        description: 'Formato de publicación en vivo o verificación de credenciales'
         required: false
         default: 'auto'
         type: choice
@@ -16,6 +16,7 @@ on:
           - auto
           - foto
           - texto
+          - verificar-token
 
 permissions:
   contents: write
@@ -51,6 +52,7 @@ jobs:
         run: node publicador_muro_acero.js --modo=${{ github.event.inputs.modo || 'auto' }}
 
       - name: 💾 Guardar historial de publicaciones en vivo
+        if: github.event.inputs.modo != 'verificar-token'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: registrar publicacion en vivo en muro de Metalidad de Acero [skip ci]"
