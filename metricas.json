@@ -7,7 +7,7 @@
     "seguidos": 3,
     "personas_hablando": 0,
     "foto_perfil": "",
-    "ultima_actualizacion": "2026-12-11T06:02:21.901Z"
+    "ultima_actualizacion": "2026-12-12T06:00:37.634Z"
   },
   "resumen_kpis": {
     "total_seguidores": 27,
@@ -1412,7 +1412,7 @@
         "seguidos": 3,
         "personas_hablando": 0,
         "foto_perfil": "",
-        "ultima_actualizacion": "2026-12-11T06:02:21.901Z"
+        "ultima_actualizacion": "2026-12-12T06:00:37.634Z"
       },
       "resumen_kpis": {
         "total_seguidores": 27,
@@ -2817,7 +2817,7 @@
         "seguidos": 0,
         "personas_hablando": 0,
         "foto_perfil": "",
-        "ultima_actualizacion": "2026-12-11T06:02:22.030Z"
+        "ultima_actualizacion": "2026-12-12T06:00:37.820Z"
       },
       "resumen_kpis": {
         "total_seguidores": 7,
@@ -2830,7 +2830,7 @@
         "reacciones_totales": 3,
         "comentarios_totales": 0,
         "compartidos_totales": 1,
-        "programados_en_servidores_meta": 77,
+        "programados_en_servidores_meta": 73,
         "total_publicaciones_sistema": 176
       },
       "rendimiento_por_horario": [
@@ -3900,37 +3900,53 @@
           "compartidos": 0,
           "tipo": "post",
           "estado": "publicado"
-        }
-      ],
-      "proximos_programados_meta": [
+        },
         {
           "id": "122116394841512707",
           "url": "https://www.facebook.com/122116394841512707",
-          "mensaje": "⏰ [Programado 2026-12-11 07:00] Regla Inquebrantable #11: El estándar que aceptas es el están...",
-          "fecha_programada": "2026-12-11T07:00:00Z",
-          "estado": "programado_en_meta"
+          "mensaje": "Regla Inquebrantable #11: El estándar que aceptas es el están...: ⚔️ REGLA INQUEBRANTABLE #11: \"EL ESTÁNDAR QUE ACEPTAS ES EL ESTÁNDAR QUE MERECES\" ⚔️  ¡DESPIERTA! Tu cama no es un refug...",
+          "fecha": "2026-12-11T07:00:00.000Z",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
         },
         {
           "id": "122116597407512707",
           "url": "https://www.facebook.com/122116597407512707",
-          "mensaje": "⏰ [Programado 2026-12-11 12:30] Contraste: El Simulador de Éxito vs Mentalidad de Acero",
-          "fecha_programada": "2026-12-11T12:30:00Z",
-          "estado": "programado_en_meta"
+          "mensaje": "Contraste: El Simulador de Éxito vs Mentalidad de Acero: ⚔️ MENTALIDAD ERRÓNEA: EL SIMULADOR DE ÉXITO vs MENTALIDAD DE ACERO ⚔️  \"EL QUE DE VERDAD TIENE PODER NO NECESITA GRITAR...",
+          "fecha": "2026-12-11T12:30:00.000Z",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
         },
         {
           "id": "122116597461512707",
           "url": "https://www.facebook.com/122116597461512707",
-          "mensaje": "⏰ [Programado 2026-12-11 17:30] Estrategia: Ley de la Gratitud de Combate - Agradece la guerra porque es l...",
-          "fecha_programada": "2026-12-11T17:30:00Z",
-          "estado": "programado_en_meta"
+          "mensaje": "Estrategia: Ley de la Gratitud de Combate - Agradece la guerra porque es l...: 🏛️ LEY DE LA GRATITUD DE COMBATE 🏛️ \"AGRADECE LA GUERRA PORQUE ES LA QUE TE SACÓ DE LA MEDIOCRIDAD\"  En un mundo lleno...",
+          "fecha": "2026-12-11T17:30:00.000Z",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
         },
         {
           "id": "122116645743512707",
           "url": "https://www.facebook.com/122116645743512707",
-          "mensaje": "⏰ [Programado 2026-12-11 21:30] Auditoría: ¿Cuidaste tu cuerpo con comida real y es...",
-          "fecha_programada": "2026-12-11T21:30:00Z",
-          "estado": "programado_en_meta"
-        },
+          "mensaje": "Auditoría: ¿Cuidaste tu cuerpo con comida real y es...: 🌙 AUDITORÍA DE CIERRE DE DÍA 🌙  \"¿CUIDASTE TU CUERPO CON COMIDA REAL Y ESFUERZO FÍSICO O LO INTOXICASTE CON PEREZA Y B...",
+          "fecha": "2026-12-11T21:30:00.000Z",
+          "reacciones": 0,
+          "comentarios": 0,
+          "compartidos": 0,
+          "tipo": "post",
+          "estado": "publicado"
+        }
+      ],
+      "proximos_programados_meta": [
         {
           "id": "122116735305512707",
           "url": "https://www.facebook.com/122116735305512707",
