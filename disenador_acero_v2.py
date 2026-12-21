@@ -72,74 +72,59 @@ def preparar_lienzo_base(bg_path, ancho=1080, alto=1350, oscuridad=0.75):
 # ==============================================================================
 # TEMPLATE 1: EL DESPERTADOR DE ACERO (07:00 AM)
 # ==============================================================================
+# Diseño de titular breve y legible para la plantilla de apertura.
 def generar_imagen_despertador(bg_path, numero_ley, frase_principal, frase_secundaria, output_path):
     ancho, alto = 1080, 1350
-    canvas = preparar_lienzo_base(bg_path, ancho, alto, oscuridad=0.72)
+    canvas = preparar_lienzo_base(bg_path, ancho, alto, oscuridad=0.52)
     draw = ImageDraw.Draw(canvas)
 
-    # 1. Badge Superior
-    f_badge = get_font("segoeuib.ttf", 26)
-    badge_txt = f"◆  REGLA INQUEBRANTABLE #{numero_ley:02d}  ◆"
-    bbox_b = draw.textbbox((0, 0), badge_txt, font=f_badge)
-    bw = bbox_b[2] - bbox_b[0]
-    bx = (ancho - bw) // 2
-    by = 130
-    draw.rounded_rectangle([bx - 24, by - 10, bx + bw + 24, by + 40], radius=10, fill=(18, 22, 30, 240), outline=(212, 160, 23, 230), width=2)
-    draw.text((bx, by), badge_txt, font=f_badge, fill=(245, 185, 45, 255))
+    def ajustar(texto, tam_max, tam_min, ancho_max, alto_max):
+        palabras = str(texto or '').split()
+        for tam in range(tam_max, tam_min - 1, -2):
+            fuente = get_font('ariblk.ttf', tam)
+            lineas, linea = [], ''
+            for palabra in palabras:
+                partes = [palabra]
+                if draw.textlength(palabra, font=fuente) > ancho_max:
+                    partes = []
+                    fragmento = ''
+                    for letra in palabra:
+                        if fragmento and draw.textlength(fragmento + letra, font=fuente) > ancho_max:
+                            partes.append(fragmento)
+                            fragmento = ''
+                        fragmento += letra
+                    if fragmento:
+                        partes.append(fragmento)
+                for parte in partes:
+                    candidato = (linea + ' ' + parte).strip()
+                    if linea and draw.textlength(candidato, font=fuente) > ancho_max:
+                        lineas.append(linea)
+                        linea = parte
+                    else:
+                        linea = candidato
+            if linea:
+                lineas.append(linea)
+            if len(lineas) * (tam + 14) <= alto_max:
+                return fuente, lineas, tam + 14
+        raise ValueError('El texto es demasiado largo para el diseño de la imagen')
 
-    # 2. Marco decorativo fino
-    draw.rectangle([(50, 50), (ancho - 50, alto - 50)], outline=(255, 255, 255, 30), width=1)
-
-    # 3. Frase Principal en gran formato (auto-wrap)
-    f_tit = get_font("ariblk.ttf", 52)
-    palabras = frase_principal.upper().split()
-    lineas = []
-    linea_actual = []
-    for p in palabras:
-        linea_actual.append(p)
-        bbox = draw.textbbox((0, 0), " ".join(linea_actual), font=f_tit)
-        if (bbox[2] - bbox[0]) > (ancho - 160):
-            linea_actual.pop()
-            lineas.append(" ".join(linea_actual))
-            linea_actual = [p]
-    if linea_actual:
-        lineas.append(" ".join(linea_actual))
-
-    total_h = len(lineas) * 72
-    y_start = 500 - (total_h // 2)
-
-    for i, l in enumerate(lineas):
-        bbox_l = draw.textbbox((0, 0), l, font=f_tit)
-        lw = bbox_l[2] - bbox_l[0]
-        lx = (ancho - lw) // 2
-        ly = y_start + (i * 72)
-        # Sombra profunda
-        draw.text((lx + 4, ly + 4), l, font=f_tit, fill=(0, 0, 0, 250))
-        # Color alternado para la última línea
-        col = (245, 185, 45, 255) if i == len(lineas) - 1 else (255, 255, 255, 255)
-        draw.text((lx, ly), l, font=f_tit, fill=col)
-
-    # Línea divisoria dorada
-    sep_y = y_start + total_h + 30
-    draw.line([(ancho // 2 - 120, sep_y), (ancho // 2 + 120, sep_y)], fill=(212, 160, 23, 220), width=3)
-
-    # 4. Frase secundaria reflexiva
+    f_label = get_font('segoeuib.ttf', 23)
+    draw.text((70, 100), f'REGLA DE ACERO  /  {numero_ley:02d}', font=f_label, fill=(245, 190, 60))
+    titulo, lineas, paso = ajustar(str(frase_principal).upper(), 92, 30, 940, 520)
+    y = 285
+    for i, linea in enumerate(lineas):
+        color = (248, 190, 55) if i == len(lineas) - 1 else (255, 255, 255)
+        draw.text((70, y), linea, font=titulo, fill=color, stroke_width=2, stroke_fill=(0, 0, 0))
+        y += paso
     if frase_secundaria:
-        f_sec = get_font("georgiab.ttf", 32)
-        bbox_sec = draw.textbbox((0, 0), frase_secundaria, font=f_sec)
-        sw = bbox_sec[2] - bbox_sec[0]
-        sx = (ancho - sw) // 2
-        sy = sep_y + 40
-        draw.text((sx + 2, sy + 2), frase_secundaria, font=f_sec, fill=(0, 0, 0, 240))
-        draw.text((sx, sy), frase_secundaria, font=f_sec, fill=(203, 213, 225, 255))
-
-    # 5. Firma de marca
-    f_brand = get_font("segoeuib.ttf", 22)
-    brand_txt = "—  M E N T A L I D A D   D E   A C E R O  —"
-    bbox_br = draw.textbbox((0, 0), brand_txt, font=f_brand)
-    draw.text(((ancho - (bbox_br[2] - bbox_br[0])) // 2, alto - 120), brand_txt, font=f_brand, fill=(148, 163, 184, 230))
-
-    canvas.convert("RGB").save(output_path, "JPEG", quality=95)
+        subtitulo, lineas_sec, paso_sec = ajustar(frase_secundaria, 35, 22, 900, 165)
+        y += 32
+        for linea in lineas_sec:
+            draw.text((70, y), linea, font=subtitulo, fill=(240, 240, 240), stroke_width=1, stroke_fill=(0, 0, 0))
+            y += paso_sec
+    draw.line([(70, 1210), (270, 1210)], fill=(245, 190, 60), width=4)
+    draw.text((70, 1230), 'MENTALIDAD DE ACERO', font=f_label, fill=(255, 255, 255))
+    canvas.convert('RGB').save(output_path, 'JPEG', quality=95)
 
 # ==============================================================================
 # TEMPLATE 2: LA BATALLA DE CONTRASTE (12:30 PM)

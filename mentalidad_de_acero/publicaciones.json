@@ -2485,5 +2485,44 @@
     "serie_id": "serie01-06",
     "post_id": "122126017005512707",
     "fecha_programada_unix": 1799879400
+  },
+  {
+    "id": 190,
+    "fecha": "2027-01-14",
+    "hora": "17:30",
+    "offset_utc": "-06:00",
+    "titulo": "El siguiente paso",
+    "texto": "Hay días en los que cumplir con el trabajo, la casa y la familia ya es un gran esfuerzo.\n\nSi hoy estás cansado, no necesitas resolver tu vida entera antes de dormir. Elige una cosa que sí puedas hacer: terminar esa llamada, ordenar tus pendientes o descansar para empezar mañana con más claridad.\n\nLa disciplina también consiste en saber cómo cuidar tu energía.\n\n¿Cuál será tu siguiente paso?\n\n#MentalidadDeAcero #Disciplina #PasoAPaso",
+    "estado": "pendiente",
+    "meta_post_id": null,
+    "slot": "despertador",
+    "imagen": "mentalidad_de_acero/serie_mexico/01.jpg",
+    "serie_id": "mexico-01-01"
+  },
+  {
+    "id": 191,
+    "fecha": "2027-01-15",
+    "hora": "17:30",
+    "offset_utc": "-06:00",
+    "titulo": "Tu presencia también importa",
+    "texto": "Trabajas para que a tu familia no le falte lo necesario. Eso tiene valor, aunque no siempre se vea.\n\nPero entre las cuentas, los pendientes y las jornadas largas, es fácil dejar para después esos momentos que también importan.\n\nTal vez hoy no puedas cambiar tu horario, pero sí regalar una conversación sin prisas, compartir la comida o preguntar cómo estuvo el día de alguien que quieres.\n\nConstruir un mejor futuro también incluye estar presentes cuando podemos.\n\n¿Qué momento sencillo disfrutas más con tu familia?\n\n#MentalidadDeAcero #Familia #VidaConPropósito",
+    "estado": "pendiente",
+    "meta_post_id": null,
+    "slot": "despertador",
+    "imagen": "mentalidad_de_acero/serie_mexico/02.jpg",
+    "serie_id": "mexico-01-02"
+  },
+  {
+    "id": 192,
+    "fecha": "2027-01-16",
+    "hora": "17:30",
+    "offset_utc": "-06:00",
+    "titulo": "Cambiar el plan no es rendirse",
+    "texto": "Tal vez tu negocio no salió como esperabas. O dejaste una meta a medias porque apareció una responsabilidad más urgente.\n\nEso no significa que todo tu esfuerzo se perdió. Ya conoces algo que antes no sabías: qué funcionó, qué te faltó y qué necesitas hacer diferente.\n\nHoy revisa tu plan y elige un paso que sí puedas sostener esta semana. No tiene que ser enorme; tiene que ser posible.\n\nEmpezar de nuevo también requiere carácter.\n\n¿Qué proyecto te gustaría retomar?\n\n#MentalidadDeAcero #VolverAEmpezar #CrecimientoPersonal",
+    "estado": "pendiente",
+    "meta_post_id": null,
+    "slot": "despertador",
+    "imagen": "mentalidad_de_acero/serie_mexico/03.jpg",
+    "serie_id": "mexico-01-03"
   }
 ]

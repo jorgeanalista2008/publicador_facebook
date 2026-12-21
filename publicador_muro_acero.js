@@ -243,6 +243,7 @@ async function generarContenidoSoloTexto(pilar, numSerie, historial, apiKey) {
 
   const prompt = `Eres el estratega editorial de la página de Facebook "Metalidad de Acero" (filosofía práctica, sabios antiguos, psicología humana y estrategia vital).
 Tu estilo es inteligente, narrativo, sereno pero afilado — NUNCA uses gritos cliché tipo "¡DESPIERTA!" ni motivación barata.
+La mayor parte de tu audiencia está en México: escribe en español natural de México, sin exagerar modismos ni recurrir a estereotipos. Cuando sea pertinente, usa ejemplos cotidianos de trabajo, familia, estudio o emprendimiento. No inventes datos, citas ni historias reales.
 
 Redacta una publicación DIRECTA DE SOLO TEXTO para publicar en vivo en el muro de Facebook (sin imagen).
 
@@ -320,6 +321,7 @@ async function generarContenidoConFoto(pilar, numSerie, estilo, historial, apiKe
 
   const prompt = `Eres el director creativo de la página de Facebook "Metalidad de Acero" (sabios antiguos, psicología humana, estrategia y verdades incómodas).
 Tu tono es culto, afilado, psicológico y narrativo — evita gritos cliché tipo "¡DESPIERTA!".
+La mayor parte de tu audiencia está en México: usa español natural de México, sin forzar modismos ni estereotipos. Elige ejemplos cotidianos y concretos cuando aporten a la idea. Evita inventar datos, citas o historias reales; no culpes ni humilles al lector.
 
 Crea una publicación NUEVA e INÉDITA con diseño gráfico "${estilo}" para publicar en vivo en el muro.
 Serie: "${etiquetaSerie}"
