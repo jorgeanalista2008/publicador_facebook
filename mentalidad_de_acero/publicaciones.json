@@ -2718,11 +2718,13 @@
     "offset_utc": "-06:00",
     "titulo": "Cambiar de estrategia",
     "texto": "Si una rutina deja de funcionar, quizá no necesitas abandonar la meta. Puede que tus horarios hayan cambiado o que el plan fuera más exigente de lo que podías sostener.\n\nPrueba una versión más breve durante una semana y observa el resultado. Ajustar con honestidad te ayuda a encontrar una forma de continuar.\n\n¿Qué parte de tu plan necesita un cambio?\n\n#MentalidadDeAcero #Disciplina #Progreso",
-    "estado": "pendiente",
-    "meta_post_id": null,
+    "estado": "programado",
+    "meta_post_id": "122128923951512707",
     "slot": "despertador",
     "imagen": "mentalidad_de_acero/serie_enero_2027/13.jpg",
-    "serie_id": "enero27-13"
+    "serie_id": "enero27-13",
+    "post_id": "122128923951512707",
+    "fecha_programada_unix": 1801265400
   },
   {
     "id": 206,
